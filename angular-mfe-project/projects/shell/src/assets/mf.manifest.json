@@ -1,0 +1,4 @@
+{
+  "mfeAuth": "http://localhost:4201/remoteEntry.js",
+  "mfeDashboard": "http://localhost:4202/remoteEntry.js"
+}

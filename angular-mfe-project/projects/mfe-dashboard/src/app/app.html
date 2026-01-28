@@ -1,0 +1,11 @@
+<div class="dashboard">
+  <h2>Dashboard Micro Frontend</h2>
+  <div class="cards">
+    @for (card of cards; track card.title) {
+      <div class="card" [style.border-left-color]="card.color">
+        <h3>{{ card.title }}</h3>
+        <p class="value" [style.color]="card.color">{{ card.value }}</p>
+      </div>
+    }
+  </div>
+</div>
